@@ -1,0 +1,16 @@
+{
+    "name": "App_flutter",
+    "version": "1.0.0",
+    "description": "A Flutter application",
+    "main": "index.js",
+    "scripts": {
+        "start-backend": "cd packages/backend && ./mvnw spring-boot:run",
+        "start-frontend": "flutter emulators --launch <emulator_id> && sleep 60 && cd packages/frontend && flutter run --debug",
+        "start": "concurrently \"npm run start-backend\" \"npm run start-frontend\""
+    },
+    "author": "Your Name",
+    "license": "MIT",
+    "dependencies": {
+        "concurrently": "^9.2.1"
+    }
+}
